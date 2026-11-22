@@ -4,7 +4,7 @@ Statische Hugo-Seite (Malerei & Grafik). Ulf Seidl pflegt sie selbst, meist übe
 Sprich Ulf mit **Du** an, schreib kurz und ohne Fachwörter. Er ist Maler, kein Programmierer.
 
 ## So ist die Seite gebaut
-- **Alle Werke stehen in `data/werke.yaml`.** Ein Eintrag je Werk; die Felder sind oben in der Datei erklärt.
+- **Alle Werke stehen in `data/werke.yaml`.** Ein Eintrag je Werk; die Felder sind in `doku/werke-felder.md` erklärt.
   Reihenfolge in der Datei = Reihenfolge auf der Seite.
 - Bilder liegen in `static/werke/` (JPG, längste Seite höchstens 1600 px, unter 400 KB).
 - Alle Bilder der alten Seite liegen als Vorrat in `archiv/alte-seite/` (nicht veröffentlicht, siehe `archiv/README.md`). Wünscht Ulf ein Werk, zuerst dort suchen.
